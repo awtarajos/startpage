@@ -1,20 +1,33 @@
 :root {
 	--font: "Arial";
-	--bgcolor: #e8e3d8;
-	--linkcolor: #4a4639;
+	--base: #090E13;
+	--surface: #1C1E25;
+	--overlay: #22262D;
+	--muted: #717C7C;
+	--subtle: #909398;
+	--text: #C5C9C7;
+	--red: #C34043;
+	--yellow: #DCA561;
+	--yellow2: #E6C384;
+	--green: #98BB6C;
+	--blue: #7FB4CA;
+	--violet: #938AA9;
+	--highlightLow: #1C1E25;
+	--highlightMed: #22262D;
+	--highlightHigh: #393B44;
 }
 
 /*-----------------------------------------------------------*/
 input {
     height: inherit;
     width: 680px;
-    background: #f5f2eb;
-    color: #5a5444;
+    background: var(--surface);
+    color: var(--text);
     font: "Cartograph CF";
     font-weight: mono;
     line-height: 1.8em;
-    box-shadow: 1px 1px 3px rgba(74, 70, 57, 0.2);
-    border: 1px solid #d4cfc0;
+    box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+    border: 1px solid var(--overlay);
     text-align: center;
     border-radius: 8px;
     outline: none;
@@ -28,7 +41,7 @@ body {
 	background-image: url('../background/bg.jpg');
 	background-repeat : no-repeat;
 */
-	background-color: #faf8f3;
+	background-color: var(--base);
 	background-size: cover;
 }
 
@@ -47,9 +60,9 @@ body {
 	width: 140px;
 	text-align: left;
 	padding-left: 3%;
-	background-color: var(--bgcolor);
+	background-color: var(--surface);
 	border-radius: 8px;
-	box-shadow: 2px 2px 8px rgba(74, 70, 57, 0.15);
+	box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
 }
 
 .box {
@@ -65,7 +78,7 @@ a {
 	display: block;
 	line-height: 2.4em;
 	font-family: var(--font);
-	color: var(--linkcolor);
+	color: var(--text);
 	font-size: 1rem;
 	text-decoration: none;
 	outline: none;
@@ -73,7 +86,7 @@ a {
 }
 
 a:hover {
-	color: #8b7355;
+	color: var(--blue);
 }
 
 .time {
@@ -81,5 +94,5 @@ a:hover {
     font-weight: mono;
     font-size: 5.5rem;
     margin: 50px 0px 50px 0px;
-    color: var(--linkcolor);
+    color: var(--text);
 }
